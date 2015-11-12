@@ -1,4 +1,4 @@
-# [Home](https://github.com/php-soft/laravel-users/wiki)
+# [[Home|]]
 
 ## Features
 
