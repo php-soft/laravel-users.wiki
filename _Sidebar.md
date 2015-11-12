@@ -2,6 +2,6 @@
 
 ## Features
 
-1. [Base CRUD](https://github.com/php-soft/laravel-users/wiki/Base-CRUD)
+1. [[Base CRUD|Base-CRUD]]
 
 ## Installation
