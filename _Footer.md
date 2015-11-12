@@ -1,1 +1,1 @@
-Contribute by PHP-Soft Team Members
+Contributed by PHP-Soft Team Members
